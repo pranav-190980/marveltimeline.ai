@@ -1,0 +1,26 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Environment variables and secrets
+.env
+
+# Virtual environment
+venv/
+
+# Project-generated data
+data/raw_audio/
+data/transcripts/
+data/processed/
+data/qdrant_db/
+
+# Other files
+.ipynb_checkpoints/
+.DS_Store
